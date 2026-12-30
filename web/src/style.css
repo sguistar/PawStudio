@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Bricolage Grotesque Variable", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+@layer base {
+  body { @apply bg-stone-50 font-sans text-emerald-950 antialiased; }
+  button, select, label:has(input[type=file]) { @apply cursor-pointer; }
+  button:disabled { @apply cursor-wait opacity-60; }
+  :focus-visible { @apply outline-3 outline-offset-4 outline-emerald-600; }
+  h1,h2,h3 { @apply text-balance; }
+  h3 { @apply mb-1 mt-4 font-semibold text-emerald-950; }
+  p { @apply text-pretty; }
+}
+@layer components {
+  .button { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-emerald-900 px-7 text-center text-sm font-bold text-white hover:bg-emerald-800; }
+  .secondary { @apply min-h-11 border border-emerald-900/30 bg-white px-5 text-emerald-950 hover:bg-emerald-50; }
+  .round { @apply inline-grid size-11 shrink-0 place-items-center rounded-full bg-white text-emerald-950 shadow-sm hover:bg-emerald-50; }
+  .option { @apply flex cursor-pointer items-center justify-center rounded-2xl border border-stone-200 bg-white text-sm font-semibold hover:border-emerald-700 has-checked:border-emerald-800 has-checked:bg-emerald-50 has-checked:ring-1 has-checked:ring-emerald-800 has-focus-visible:outline-2 has-focus-visible:outline-offset-2; }
+  .dialog-frame { @apply fixed inset-0 z-50 m-auto h-fit max-h-[92dvh] w-11/12 max-w-md overflow-y-auto overscroll-contain rounded-3xl bg-white p-5 text-emerald-950 shadow-xl sm:p-7; }
+  .field { @apply flex min-w-0 flex-col gap-1.5 text-sm font-semibold; }
+  .field input,.field select,.field textarea { @apply min-h-11 w-full min-w-0 rounded-xl border border-stone-300 bg-white px-3 py-2 text-base font-normal; }
+}
