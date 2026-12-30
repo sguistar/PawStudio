@@ -1,6 +1,6 @@
 # PawStudio
 
-[Live demo](https://sguistar.github.io/PawStudio/?lang=en) · [Source](https://github.com/sguistar/PawStudio) · [Kaggle notebook](https://www.kaggle.com/code/stellacafe/pawstudio-local-photo-ranking-and-onnx-export) · [Economics](https://github.com/sguistar/PawStudio/blob/main/notebook/unit_economics_sim.ipynb)
+[Live demo](https://sguistar.github.io/PawStudio/?lang=en) · [Source](https://github.com/sguistar/PawStudio) · [Kaggle notebook](https://www.kaggle.com/code/stellacafe/pawstudio-local-photo-ranking-and-onnx-export) · [Economics](https://github.com/sguistar/PawStudio/blob/main/notebook/unit_economics_sim.ipynb) · [YouTube](https://youtu.be/mOdfFNZe56c) · [Kaggle fee scenarios](https://www.kaggle.com/code/stellacafe/pawstudio-rescue-allocation-and-payment-fees)
 
 A browser-based pet photo selector, keepsake studio and free adoption poster maker for the PetFinder.my AI Fur Good challenge. The interface supports English and Chinese. All financial activity is simulated.
 

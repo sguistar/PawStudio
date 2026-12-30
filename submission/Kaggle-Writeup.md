@@ -1,6 +1,6 @@
 # PawStudio | A cover for your pet, a poster for a rescue
 
-[Live demo](https://sguistar.github.io/PawStudio/?lang=en) · [Source](https://github.com/sguistar/PawStudio) · [Kaggle notebook](https://www.kaggle.com/code/stellacafe/pawstudio-local-photo-ranking-and-onnx-export) · [Economics](https://github.com/sguistar/PawStudio/blob/main/notebook/unit_economics_sim.ipynb)
+[Live demo](https://sguistar.github.io/PawStudio/?lang=en) · [Source](https://github.com/sguistar/PawStudio) · [Kaggle notebook](https://www.kaggle.com/code/stellacafe/pawstudio-local-photo-ranking-and-onnx-export) · [Economics](https://github.com/sguistar/PawStudio/blob/main/notebook/unit_economics_sim.ipynb) · [YouTube](https://youtu.be/mOdfFNZe56c) · [Kaggle fee scenarios](https://www.kaggle.com/code/stellacafe/pawstudio-rescue-allocation-and-payment-fees)
 
 A dog carrying a flower can make someone stop scrolling. For an owner, that photograph might belong on a magazine cover. For a volunteer, it might be the picture that gets a foster dog noticed. PawStudio uses the same local photo workflow for both. Owners can try a digital keepsake bundle with a transparent rescue allocation. Rescuers get the poster maker free.
 
